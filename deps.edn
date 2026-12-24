@@ -1,5 +1,5 @@
 {:paths ["src" "resources"]
- :deps {org.clojure/clojure {:mvn/version "1.12.6"}
+ :deps {org.clojure/clojure {:mvn/version "1.12.8"}
         org.clojure/data.json {:mvn/version "2.5.2"}
         com.taoensso/timbre {:mvn/version "6.8.0"}
 
@@ -35,7 +35,7 @@
         {:mvn/version "0.2.3"}
 
         ;; babashka.fs — filesystem sugar (canonicalize, relativize, etc.)
-        babashka/fs {:mvn/version "0.5.34"}}
+        babashka/fs {:mvn/version "0.5.35"}}
  :aliases
  {
   ;; :build — tools.build entrypoint (clojure -T:build <task>). Canonical hive
