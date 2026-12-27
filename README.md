@@ -5,7 +5,7 @@
 [![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/lsp-mcp.svg)](https://clojars.org/io.github.hive-agi/lsp-mcp)
 [![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/lsp-mcp)](https://cljdoc.org/d/io.github.hive-agi/lsp-mcp/CURRENT)
 [![release](https://github.com/hive-agi/lsp-mcp/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/lsp-mcp/actions/workflows/release.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 <!-- /hive-badges -->
 
@@ -105,4 +105,4 @@ The `ILspBridge` protocol (DIP) decouples `tools.clj` from any LSP backend; the 
 
 ## License
 
-MIT
+MIT + No Capture License 1.1 (source-available, not OSI open source); see [LICENSE](LICENSE).
